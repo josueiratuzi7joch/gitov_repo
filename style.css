@@ -1,0 +1,81 @@
+h1{
+    background-color: rgb(229, 49, 49);
+    height: 4rem; 
+    box-shadow: rgb(16, 241, 65) 2px 4px 0px 1px;
+ }
+ #input{
+   display: flex;
+   text-align: center;
+   position: relative;
+   
+   height: 2rem;
+   
+ }
+ #put{
+    padding-left: 4rem;
+   width: 15rem;
+   height: 2rem;
+   gap: 2rem;
+   border-radius: 1px;
+   border: none;
+   border-bottom: 2px solid black;
+   outline: none;
+ }
+ #img{
+    position: absolute;
+    margin-left: 2rem;
+ }
+ #in{
+    position: relative;
+    margin-left: -3rem;
+ }
+ footer{
+    text-align: center;
+    background-color: blue;
+    height: 3rem;
+    width: 79rem;
+    margin-top: 4rem;
+  
+
+ } 
+ form{
+    width: 18rem;
+ }
+ fieldset{
+    text-align: center;
+ }
+ #submit{
+    text-align: center;
+    background-color: blue;
+    border-radius: 2rem;
+    border: none;
+ }
+
+  #submit:hover{
+    text-align: center;
+    background-color: blue;
+    border-radius: 2rem;
+    border: none;
+    cursor: pointer;
+    color: brown;
+ }
+ #b{
+    display: flex;
+    position: relative;
+    text-align: center;
+
+    
+ }
+ #i{
+    position: absolute;
+ }
+ #w{
+    text-align: center;
+ }
+ #ss{
+    display: flex;
+    position: row;
+    gap: 2rem;
+ }
+}
+
